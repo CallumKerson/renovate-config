@@ -63,6 +63,12 @@
       "semanticCommitType": "build"
     },
     {
+      "description": "uv from mise and the uv_build backend in pyproject.toml are released together, so update them in one PR. Both only affect the build",
+      "matchDepNames": ["uv", "uv_build"],
+      "groupName": "uv",
+      "semanticCommitType": "build"
+    },
+    {
       "description": "Python build backends only affect how the package is built, so must not cut a release",
       "matchManagers": ["pep621"],
       "matchDepTypes": ["build-system.requires"],
@@ -82,9 +88,8 @@
       "semanticCommitType": "build"
     },
     {
-      "description": "Astral's releases are trusted, so automerge their tools' minor and patch updates from mise even before 1.0",
-      "matchManagers": ["mise"],
-      "matchDepNames": ["uv", "ruff", "ty"],
+      "description": "Astral's releases are trusted, so automerge minor and patch updates to their tools and uv_build even before 1.0. A grouped PR automerges only if every update in it does",
+      "matchDepNames": ["uv", "uv_build", "ruff", "ty"],
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true
     },
