@@ -81,10 +81,11 @@
       "semanticCommitType": "fix"
     },
     {
-      "description": "New versions of this preset are my own changes, so take them straight away. They only change dependency config, so must not cut a release",
+      "description": "New versions of this preset are my own changes, so take them straight away, outside the weekly schedule. They only change dependency config, so must not cut a release",
       "matchManagers": ["renovate-config"],
       "matchDepNames": ["CallumKerson/renovate-config"],
       "minimumReleaseAge": null,
+      "schedule": ["* * * * *"],
       "semanticCommitType": "build"
     },
     {
