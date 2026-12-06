@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/CallumKerson/renovate-config/compare/v1.2.0...v1.3.0) (2026-12-06)
+
+
+### Features
+
+* update uv and uv_build together in one PR ([#73](https://github.com/CallumKerson/renovate-config/issues/73)) ([b1ce3c1](https://github.com/CallumKerson/renovate-config/commit/b1ce3c158e8fb487954565e6039cb650d4cba406))
+
 ## [1.2.0](https://github.com/CallumKerson/renovate-config/compare/v1.1.0...v1.2.0) (2026-10-13)
 
 
