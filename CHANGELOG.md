@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/CallumKerson/renovate-config/compare/v1.3.0...v1.4.0) (2026-12-06)
+
+
+### Features
+
+* take preset updates outside the weekly schedule ([#75](https://github.com/CallumKerson/renovate-config/issues/75)) ([30ada5d](https://github.com/CallumKerson/renovate-config/commit/30ada5d04a3ed879f96cd1aa6f7ff1cf123ba629))
+
 ## [1.3.0](https://github.com/CallumKerson/renovate-config/compare/v1.2.0...v1.3.0) (2026-12-06)
 
 
