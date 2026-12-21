@@ -1,7 +1,7 @@
-amends "package://github.com/jdx/hk/releases/download/v2.7.0/hk@2.7.0#/Config.pkl"
-import "package://github.com/jdx/hk/releases/download/v2.7.0/hk@2.7.0#/Builtins.pkl"
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
 
-min_hk_version = "2.7.0"
+min_hk_version = "2.18.0"
 
 // mise verifies its lockfile and sidecar locks by digest, so formatting them breaks `mise install --locked`.
 // release-please writes CHANGELOG.md, whose commit hashes typos reads as misspellings, and its manifest, in its own JSON style.
@@ -9,7 +9,7 @@ min_hk_version = "2.7.0"
 exclude = List(".config/mise.lock", ".config/mise/locks", ".config/release-please-manifest.json", "CHANGELOG.md", "LICENSE")
 
 local linters = new Mapping<String, Step> {
-    ["jactionlint"] = Builtins.jactionlint
+    ["arbitre"] = Builtins.arbitre
     ["rumdl"] = Builtins.rumdl
     // oxfmt only formats JSON here: tombi, ryl and rumdl own TOML, YAML and Markdown
     ["oxfmt"] = (Builtins.oxfmt) {
@@ -36,7 +36,7 @@ hooks {
         steps {
             ["check_conventional_commit"] = Builtins.check_conventional_commit
             ["typos"] {
-                check = "typos {{commit_msg_file}}"
+                check = "typos --config .typos.toml {{commit_msg_file}}"
             }
         }
     }
