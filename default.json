@@ -156,6 +156,13 @@
       "automerge": true
     },
     {
+      "description": "mise-monorepo-actions tags each action separately, such as release-v0.2.0. Renovate only updates the digest of prefixed tags, so compare versions that share a prefix. Drop this once renovatebot/renovate#45441 ships",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["CallumKerson/mise-monorepo-actions"],
+      "extractVersion": "^(?<version>.+)$",
+      "versioning": "regex:^(?<compatibility>[a-z-]+)-v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
+    },
+    {
       "description": "mise's oxfmt and oxlint resolve to oxc's GitHub tags, such as oxfmt_v0.83.0, whose prefix Renovate does not strip, so it finds no updates. Look them up on npm instead",
       "matchManagers": ["mise"],
       "matchPackageNames": ["oxc-project/oxc/oxfmt"],
