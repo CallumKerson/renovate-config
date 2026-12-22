@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/CallumKerson/renovate-config/compare/v1.4.0...v1.5.0) (2026-12-22)
+
+
+### Features
+
+* clear updates overnight on Sundays and fix missed ones ([#86](https://github.com/CallumKerson/renovate-config/issues/86)) ([a3b169b](https://github.com/CallumKerson/renovate-config/commit/a3b169bf9fc4898804cea0d10358d0b4c018c97e))
+
 ## [1.4.0](https://github.com/CallumKerson/renovate-config/compare/v1.3.0...v1.4.0) (2026-12-06)
 
 
