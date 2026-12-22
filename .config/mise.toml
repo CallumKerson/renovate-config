@@ -18,7 +18,7 @@ oxfmt = { depends = "aube", "version" = "0.83.0" }
 rumdl = "v0.3.11"
 # arbitre runs shellcheck over workflow run: scripts
 shellcheck = "0.12.0"
-tombi = "1.8.7"
+tombi = "1.12.0"
 typos = "1.53.0"
 
 [task_config]
