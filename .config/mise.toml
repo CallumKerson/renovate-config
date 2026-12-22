@@ -3,7 +3,7 @@
 arbitre = "3.1.0"
 aube = "v2.12.0"
 hk = "2.18.0"
-node = "24.24.0"
+node = "26.15.0"
 "npm:renovate" = { depends = "aube", version = "45.43.8", allow_builds = [
   # re2 downloads a prebuilt binary, without which the validator checks
   # regexes with JavaScript's RegExp rather than the RE2 that Renovate runs
