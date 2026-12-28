@@ -14,7 +14,7 @@ node = "26.15.1"
   # refuses it
   "@yarnpkg/libzip@3.2.2",
 ] }
-oxfmt = { depends = "aube", "version" = "0.83.0" }
+oxfmt = { depends = "aube", "version" = "0.84.0" }
 rumdl = "v0.4.3"
 # arbitre runs shellcheck over workflow run: scripts
 shellcheck = "0.12.0"
